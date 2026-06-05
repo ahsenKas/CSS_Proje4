@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  position: relative;
+  min-height: 100vh;
+  background-color: blanchedalmond;
+  border-style: double;
+}
+.main-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: rgb(255, 177, 9);
+  border: 3px solid brown;
+  border-radius: 15px;
+}
+
+.kart img {
+  width: 90%;
+  height: 500px;
+  object-fit: cover;
+  display: block;
+  border-radius: 10px;
+  display: block;
+}
+
+.kart {
+  width: 45%;
+  margin: 20px;
+  padding: 20px;
+  background-color: #f5deb3;
+  border: 2px solid brown;
+  border-radius: 10px;
+}
+
+.kart:hover {
+  box-shadow: 0 4px 10px red;
+}
+
+#baslik {
+  font-family: Arial;
+  font-size: 50px;
+  color: brown;
+  background-color: beige;
+  text-align: center;
+  margin: 0;
+}
+
+.kart:hover {
+  box-shadow: 0 4px 10px red;
+}
+
+h3 {
+  font-family: Arial;
+  font-size: 30px;
+  color: brown;
+  background-color: #d2b48c;
+  margin-left: 20px;
+}
